@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Wordly</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Wordly</div>
+
+        <nav class="nav-links">
+            <button id="searchBtn" class="icon-btn">🔍</button>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <p class="tag">Word of the Day</p>
+
+            <div class="word-row">
+                <h1 id="wodWord">Loading...</h1>
+                <button id="refreshBtn" title="New Word">⟳</button>
+            </div>
+
+            <p id="wodMeaning" class="definition"></p>
+        </section>
+    </main>
+
+    <div id="searchOverlay" class="overlay">
+        <div class="search-box">
+            <div class="cls-btn">
+                <button class="close-icon" onclick="closeSearch()">✕</button>
+            </div>
+            <input type="text" id="searchInput" placeholder="Search a word...">
+
+            <div class="search-actions">
+                <button onclick="searchWord()">Search</button>
+            </div>
+
+            <div id="result"></div>
+
+        </div>
+    </div>
+
+    <div class="creator">
+        <span>Created by Deepak</span>
+        <div class="creator-links">
+            <a href="https://instagram.com/ob.deepak_" target="_blank">Instagram</a>
+            <a href="https://linkedin.com/in/deepak-padhan-82ba59264" target="_blank">LinkedIn</a>
+            <a href="https://github.com/d33pak-07" target="_blank">GitHub</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
